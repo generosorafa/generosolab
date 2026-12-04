@@ -1,159 +1,159 @@
 {
   "source": "brapi.dev com contingência de mercado",
   "delayed": true,
-  "fetchedAt": "2026-12-04T08:56:46.288Z",
+  "fetchedAt": "2026-12-04T21:28:54.284Z",
   "quotes": [
     {
       "symbol": "PETR4",
       "name": "Petrobras",
-      "price": 41.39,
-      "change": -1,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 41.78,
+      "change": 0.9422565837158747,
+      "marketTime": "2026-12-04T21:05:55.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/PETR4.svg"
     },
     {
       "symbol": "VALE3",
       "name": "Vale",
-      "price": 57.75,
-      "change": 0.87,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 58.4,
+      "change": 1.13,
+      "marketTime": "2026-12-04T21:27:30.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/VALE3.svg"
     },
     {
       "symbol": "ITUB4",
       "name": "Itaú Unibanco",
-      "price": 40.65,
-      "change": -1.669085631349794,
-      "marketTime": "2026-12-03T21:05:47.000Z",
+      "price": 40.81,
+      "change": 0.39,
+      "marketTime": "2026-12-04T21:27:30.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/ITUB4.svg"
     },
     {
       "symbol": "BBAS3",
       "name": "Banco do Brasil",
-      "price": 15.63,
-      "change": -4.23,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 15.33,
+      "change": -1.91938579654511,
+      "marketTime": "2026-12-04T21:10:14.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BBAS3.svg"
     },
     {
       "symbol": "ABCB4",
       "name": "Banco ABC Brasil",
-      "price": 23.97,
-      "change": -3.27,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 23.87,
+      "change": -0.4171881518564784,
+      "marketTime": "2026-12-04T21:05:59.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/ABCB4.svg"
     },
     {
       "symbol": "BBDC3",
       "name": "Bradesco",
-      "price": 13.35,
-      "change": -2.126099706744875,
-      "marketTime": "2026-12-03T21:05:44.000Z",
+      "price": 13.09,
+      "change": -1.9475655430711596,
+      "marketTime": "2026-12-04T21:05:50.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BBDC3.svg"
     },
     {
       "symbol": "BBSE3",
       "name": "BB Seguridade",
-      "price": 35.85,
-      "change": -2.182810368349242,
-      "marketTime": "2026-12-03T21:05:36.000Z",
+      "price": 35.6,
+      "change": -0.697350069735007,
+      "marketTime": "2026-12-04T21:05:43.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BBSE3.svg"
     },
     {
       "symbol": "CMIG4",
       "name": "Cemig",
-      "price": 11.14,
-      "change": -0.8,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 11.18,
+      "change": 0.36,
+      "marketTime": "2026-12-04T21:27:30.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/CMIG4.svg"
     },
     {
       "symbol": "ITSA4",
       "name": "Itaúsa",
       "price": 13.39,
-      "change": -1.76,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "change": 0,
+      "marketTime": "2026-12-04T21:27:30.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/ITSA4.svg"
     },
     {
       "symbol": "ITUB3",
       "name": "Itaú Unibanco",
-      "price": 45.05,
-      "change": -1.01,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 45.23,
+      "change": 0.39955604883462764,
+      "marketTime": "2026-12-04T21:05:35.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/ITUB3.svg"
     },
     {
       "symbol": "KLBN4",
       "name": "Klabin",
-      "price": 3.18,
-      "change": -0.63,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 3.13,
+      "change": -1.57,
+      "marketTime": "2026-12-04T21:27:30.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/KLBN4.svg"
     },
     {
       "symbol": "SAPR4",
       "name": "Sanepar",
-      "price": 6.75,
-      "change": -1.75,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 6.84,
+      "change": 1.3333333333333313,
+      "marketTime": "2026-12-04T21:03:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/SAPR4.svg"
     },
     {
       "symbol": "WIZC3",
       "name": "Wiz Co",
-      "price": 6.79,
-      "change": -0.14705882352940863,
-      "marketTime": "2026-12-03T21:03:00.000Z",
+      "price": 6.92,
+      "change": 1.9145802650957273,
+      "marketTime": "2026-12-04T21:04:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/WIZC3.svg"
     },
     {
       "symbol": "CSUD3",
       "name": "CSU Digital",
-      "price": 14.16,
-      "change": -0.42,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 14.19,
+      "change": 0.2118644067796565,
+      "marketTime": "2026-12-04T20:54:45.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/CSUD3.svg"
     },
     {
       "symbol": "CPFE3",
       "name": "CPFL Energia",
-      "price": 43.24,
-      "change": -1.59,
-      "marketTime": "2026-12-03T22:47:35.000Z",
+      "price": 43.4,
+      "change": 0.3700277520813982,
+      "marketTime": "2026-12-04T21:05:47.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/CPFE3.svg"
     },
     {
       "symbol": "TIMS3",
       "name": "TIM",
-      "price": 21.98,
-      "change": 0.09,
-      "marketTime": "2026-12-03T22:47:35.000Z",
+      "price": 21.45,
+      "change": -2.4112829845313972,
+      "marketTime": "2026-12-04T21:05:50.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/TIMS3.svg"
     },
     {
       "symbol": "GGRC11",
       "name": "GGR Covepi Renda",
-      "price": 8.09,
-      "change": -1.58,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 8.08,
+      "change": -0.12360939431396523,
+      "marketTime": "2026-12-04T21:03:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/GGRC11.svg"
     },
     {
       "symbol": "GARE11",
       "name": "Guardian Real Estate",
-      "price": 7.94,
-      "change": -0.63,
-      "marketTime": "2026-12-03T22:47:36.000Z",
+      "price": 8,
+      "change": 0.76,
+      "marketTime": "2026-12-04T21:26:30.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
     },
     {
       "symbol": "PORD11",
       "name": "Polo Crédito Imobiliário",
-      "price": 7.67,
-      "change": -2.17,
-      "marketTime": "2026-12-03T22:47:36.000Z",
-      "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
+      "price": 7.63,
+      "change": -0.521512385919166,
+      "marketTime": "2026-12-04T21:04:00.000Z",
+      "logoUrl": "https://icons.brapi.dev/icons/PORD11.svg"
     }
   ]
 }
