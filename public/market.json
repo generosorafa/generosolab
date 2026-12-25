@@ -1,38 +1,38 @@
 {
   "source": "brapi.dev com contingência de mercado",
   "delayed": true,
-  "fetchedAt": "2026-12-25T19:18:33.232Z",
+  "fetchedAt": "2026-12-25T23:58:47.958Z",
   "quotes": [
     {
       "symbol": "PETR4",
       "name": "Petrobras",
       "price": 41.04,
-      "change": 0.59,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 0.588235294117652,
+      "marketTime": "2026-12-23T21:05:37.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/PETR4.svg"
     },
     {
       "symbol": "VALE3",
       "name": "Vale",
       "price": 55.1,
-      "change": 0.29122679286495035,
-      "marketTime": "2026-12-23T21:05:57.000Z",
+      "change": 0.29,
+      "marketTime": "2026-12-23T21:00:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/VALE3.svg"
     },
     {
       "symbol": "ITUB4",
       "name": "Itaú Unibanco",
       "price": 39.23,
-      "change": 0.9521358723623197,
-      "marketTime": "2026-12-23T21:05:38.000Z",
+      "change": 0.95,
+      "marketTime": "2026-12-23T21:00:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/ITUB4.svg"
     },
     {
       "symbol": "BBAS3",
       "name": "Banco do Brasil",
       "price": 14.44,
-      "change": -0.41379310344827924,
-      "marketTime": "2026-12-23T21:05:42.000Z",
+      "change": -0.41,
+      "marketTime": "2026-12-23T21:00:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BBAS3.svg"
     },
     {
@@ -47,8 +47,8 @@
       "symbol": "BBDC3",
       "name": "Bradesco",
       "price": 13.07,
-      "change": 1.0046367851622935,
-      "marketTime": "2026-12-23T21:05:32.000Z",
+      "change": 1,
+      "marketTime": "2026-12-23T21:00:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BBDC3.svg"
     },
     {
@@ -71,8 +71,8 @@
       "symbol": "ITSA4",
       "name": "Itaúsa",
       "price": 12.82,
-      "change": 0.94,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 0.9448818897637875,
+      "marketTime": "2026-12-23T21:05:52.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/ITSA4.svg"
     },
     {
@@ -87,8 +87,8 @@
       "symbol": "KLBN4",
       "name": "Klabin",
       "price": 2.81,
-      "change": 3.690036900369007,
-      "marketTime": "2026-12-23T21:05:34.000Z",
+      "change": 3.69,
+      "marketTime": "2026-12-23T21:00:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/KLBN4.svg"
     },
     {
@@ -103,16 +103,16 @@
       "symbol": "WIZC3",
       "name": "Wiz Co",
       "price": 5.59,
-      "change": 2.5763358778625887,
-      "marketTime": "2026-12-23T21:03:00.000Z",
+      "change": -11.55,
+      "marketTime": "2026-12-23T21:00:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/WIZC3.svg"
     },
     {
       "symbol": "CSUD3",
       "name": "CSU Digital",
       "price": 13.75,
-      "change": 2.1545319465081656,
-      "marketTime": "2026-12-23T21:03:00.000Z",
+      "change": 2.15,
+      "marketTime": "2026-12-23T21:00:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/CSUD3.svg"
     },
     {
@@ -135,25 +135,25 @@
       "symbol": "GGRC11",
       "name": "GGR Covepi Renda",
       "price": 8.3,
-      "change": 0.61,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 0.6060606060606146,
+      "marketTime": "2026-12-23T21:04:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/GGRC11.svg"
     },
     {
       "symbol": "GARE11",
       "name": "Guardian Real Estate",
       "price": 8,
-      "change": 0.25,
-      "marketTime": "2026-12-23T21:00:00.000Z",
-      "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
+      "change": 0.25062656641603476,
+      "marketTime": "2026-12-23T21:04:00.000Z",
+      "logoUrl": "https://icons.brapi.dev/icons/GARE11.svg"
     },
     {
       "symbol": "PORD11",
       "name": "Polo Crédito Imobiliário",
       "price": 7.63,
-      "change": 2.55,
+      "change": 2.5537634408602083,
       "marketTime": "2026-12-23T21:00:00.000Z",
-      "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
+      "logoUrl": "https://icons.brapi.dev/icons/PORD11.svg"
     }
   ]
 }
