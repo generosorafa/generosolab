@@ -1,7 +1,7 @@
 {
   "source": "brapi.dev com contingência de mercado",
   "delayed": true,
-  "fetchedAt": "2026-12-24T19:30:58.160Z",
+  "fetchedAt": "2026-12-25T00:13:41.000Z",
   "quotes": [
     {
       "symbol": "PETR4",
@@ -31,8 +31,8 @@
       "symbol": "BBAS3",
       "name": "Banco do Brasil",
       "price": 14.44,
-      "change": -0.41,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": -0.41379310344827924,
+      "marketTime": "2026-12-23T21:05:42.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BBAS3.svg"
     },
     {
@@ -55,24 +55,24 @@
       "symbol": "BBSE3",
       "name": "BB Seguridade",
       "price": 36.26,
-      "change": 1.23,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 1.2283640424343878,
+      "marketTime": "2026-12-23T21:05:49.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/BBSE3.svg"
     },
     {
       "symbol": "CMIG4",
       "name": "Cemig",
       "price": 10.87,
-      "change": -1.54,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 0.16125316747293317,
+      "marketTime": "2026-12-23T21:05:34.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/CMIG4.svg"
     },
     {
       "symbol": "ITSA4",
       "name": "Itaúsa",
       "price": 12.82,
-      "change": 0.94,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 0.9448818897637875,
+      "marketTime": "2026-12-23T21:05:52.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/ITSA4.svg"
     },
     {
@@ -103,8 +103,8 @@
       "symbol": "WIZC3",
       "name": "Wiz Co",
       "price": 5.59,
-      "change": -11.55,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 2.5763358778625887,
+      "marketTime": "2026-12-23T21:03:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/WIZC3.svg"
     },
     {
@@ -127,25 +127,25 @@
       "symbol": "TIMS3",
       "name": "TIM",
       "price": 21.83,
-      "change": 0.69,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 0.6918819188191817,
+      "marketTime": "2026-12-23T21:05:51.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/TIMS3.svg"
     },
     {
       "symbol": "GGRC11",
       "name": "GGR Covepi Renda",
       "price": 8.3,
-      "change": 0.61,
-      "marketTime": "2026-12-23T21:00:00.000Z",
+      "change": 0.6060606060606146,
+      "marketTime": "2026-12-23T21:04:00.000Z",
       "logoUrl": "https://icons.brapi.dev/icons/GGRC11.svg"
     },
     {
       "symbol": "GARE11",
       "name": "Guardian Real Estate",
       "price": 8,
-      "change": 0.25062656641603476,
-      "marketTime": "2026-12-23T21:04:00.000Z",
-      "logoUrl": "https://icons.brapi.dev/icons/GARE11.svg"
+      "change": 0.25,
+      "marketTime": "2026-12-23T21:00:00.000Z",
+      "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
     },
     {
       "symbol": "PORD11",
